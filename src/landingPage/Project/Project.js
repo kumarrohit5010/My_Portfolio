@@ -51,7 +51,7 @@ export default function ImgMediaCard() {
                     size="small"
                     class="projBtn"
                     onClick={() =>
-                      window.open("https://your-link.com", "_blank")
+                      window.open("https://github.com/kumarrohit5010/Contact_form", "_blank")
                     }
                   >
                     Source Code
@@ -95,7 +95,7 @@ export default function ImgMediaCard() {
                     size="small"
                     class="projBtn"
                     onClick={() =>
-                      window.open("https://your-link.com", "_blank")
+                      window.open("https://github.com/kumarrohit5010/SignUp_LoginPage", "_blank")
                     }
                   >
                     Source Code
@@ -140,7 +140,7 @@ export default function ImgMediaCard() {
                     size="small"
                     class="projBtn"
                     onClick={() =>
-                      window.open("https://your-link.com", "_blank")
+                      window.open("https://github.com/kumarrohit5010/Todo_App", "_blank")
                     }
                   >
                     Source Code
@@ -190,7 +190,7 @@ export default function ImgMediaCard() {
                     size="small"
                     class="projBtn"
                     onClick={() =>
-                      window.open("https://your-link.com", "_blank")
+                      window.open("https://github.com/kumarrohit5010/WeatherApplication", "_blank")
                     }
                   >
                     Source Code
@@ -242,7 +242,7 @@ export default function ImgMediaCard() {
                     size="small"
                     class="projBtn"
                     onClick={() =>
-                      window.open("https://your-link.com", "_blank")
+                      window.open("https://github.com/kumarrohit5010/Lottery_Game", "_blank")
                     }
                   >
                     Source Code
@@ -282,7 +282,7 @@ export default function ImgMediaCard() {
                     size="small"
                     class="projBtn"
                     onClick={() =>
-                      window.open("https://wanderlust-75b5.onrender.com/listings", "_blank")
+                      window.open("https://wanderlust-kaf7.onrender.com", "_blank")
                     }
                   >
                     View Project
@@ -291,7 +291,7 @@ export default function ImgMediaCard() {
                     size="small"
                     class="projBtn"
                     onClick={() =>
-                      window.open("https://your-link.com", "_blank")
+                      window.open("https://github.com/kumarrohit5010/WanderLust", "_blank")
                     }
                   >
                     Source Code
